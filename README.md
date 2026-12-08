@@ -8,6 +8,8 @@
 <td valign="top"><img src="./lighthouse.svg" width="400"></td>
 <td valign="top">
 
+<td valign="middle"><img src="./lighthouse.svg" width="420"></td>
+
 <pre>
 +--------------------------------------------+
 | $ whoami                                   |
