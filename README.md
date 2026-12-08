@@ -1,6 +1,8 @@
 
-
+<table>
+<tr>
 <td valign="middle"><img src="./lighthouse.svg" width="420"></td>
+<td valign="top">
 
 <pre>
 +--------------------------------------------+
