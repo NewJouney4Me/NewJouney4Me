@@ -1,8 +1,4 @@
-
-<table>
-<tr>
-<td valign="middle"><img src="./lighthouse.svg" width="420"></td>
-<td valign="top">
+<img align="left" width="240" src="https://raw.githubusercontent.com/NewJouney4Me/NewJouney4Me/main/lighthouse.svg" />
 
 <pre>
 +--------------------------------------------+
