@@ -3,7 +3,7 @@
 <td valign="top"><img src="./lighthouse.svg" width="400"></td>
 <td valign="top">
 
-<!-- phần giới thiệu để sau -->
+Hello
 
 </td>
 </tr>
