@@ -1,6 +1,7 @@
-<img align="left" width="240" src="https://raw.githubusercontent.com/NewJouney4Me/NewJouney4Me/main/lighthouse.svg" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NewJouney4Me/NewJouney4Me/main/banner-pixel.gif" alt="Pixel art desk at night with a glowing terminal, a steaming coffee cup and a crescent moon outside the window" width="100%" />
+</p>
 
-<pre>
 +--------------------------------------------+
 | $ whoami                                   |
 | > Tran Vo Tuan Khang                       |
